@@ -85,7 +85,7 @@ export default defineType({
 
 ## Requirements
 
-- Sanity Studio v3 or v4
+- Sanity Studio v6 (6.27 or later) or v7
 - Lottie `.json` files (exported from After Effects or similar tools)
 
 ---
